@@ -2,7 +2,7 @@ This page is a summary. The ordered outcomes are in [docs/ROADMAP.md](https://gi
 
 | Phase | Aim | State on 2026-11-13 |
 | --- | --- | --- |
-| P0 | Tracking baseline and a local request boundary for the unauthenticated API | In progress; host and cross-origin checks are merged, the session requirement is not |
+| P0 | Tracking baseline and a local request boundary for the unauthenticated API | In progress; the request checks and the local session for sync settings are merged, the branching and contribution documents are open |
 | P1 | Connect a Google account for read-only Gmail and Calendar, as the first connection path | Planned; issues filed |
 | Not yet placed | Interoperability policy, a shared correspondence contract, evaluation of a second email adapter, an optional AI task contract, a compatibility matrix, and guided setup of the core | Planned; issues filed; priority provisional |
 | P2 | Optional workflow access | Planned; not yet tracked |
@@ -19,4 +19,4 @@ See the [security policy](https://github.com/westondunn/nextup-get-hired/blob/ma
 
 ---
 
-Summary of the repository documents at commit [`ea8b896`](https://github.com/westondunn/nextup-get-hired/commit/ea8b896936d86a6c8a4f33446cc7a515e3c1cbe9). Last synchronized: 2026-11-13.
+Summary of the repository documents at commit [`71011e7`](https://github.com/westondunn/nextup-get-hired/commit/71011e788bf91cef013ef333828158ee3623d176). Last synchronized: 2026-11-13.
